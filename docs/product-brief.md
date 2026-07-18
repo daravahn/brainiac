@@ -14,13 +14,16 @@ Essas atividades consomem tempo do organizador e do conselho, aumentam a chance 
 
 ## Proposta
 
-Criar um app multiplataforma para apoiar a operacao completa dos eventos:
+Criar uma aplicação web responsiva para apoiar a operação completa dos eventos:
 
 - antes do evento, os jogadores se inscrevem e enviam as informacoes necessarias;
 - durante o evento, o organizador gera mesas e acompanha as rodadas;
 - o conselho valida resultados e decks;
-- perto do inicio do evento, os jogadores conseguem copiar o codigo da Wizard no proprio app;
-- ao final, o sistema atualiza automaticamente o ranking do dia e da season.
+- perto do início do evento, os jogadores conseguem copiar o código da Wizard no navegador;
+- ao final, o sistema atualiza automaticamente o ranking do dia e da season;
+- a experiência do jogador funciona bem no celular, sem exigir instalação;
+- organização e conselho usam a mesma aplicação com telas adequadas a desktop e tablet;
+- a inscrição é pública, mas o jogador precisa autenticar e vincular sua inscrição antes de participar no dia do evento.
 
 ## Publico principal
 
@@ -45,6 +48,7 @@ O primeiro teste precisa permitir:
 
 ## Fora do MVP
 
+- aplicativos Flutter, Android e iOS nativos;
 - tracking detalhado da partida;
 - verificacao automatica de preco dos decks;
 - estatisticas avancadas;
@@ -58,4 +62,5 @@ O primeiro teste precisa permitir:
 - suporte a dia de troca de decks;
 - analytics da season;
 - pagina publica de standings;
-- tracking de partidas em tempo real.
+- tracking de partidas em tempo real;
+- reavaliacao de Flutter e clientes nativos depois da validacao do produto web.

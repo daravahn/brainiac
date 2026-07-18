@@ -8,7 +8,16 @@
 - nome
 - email
 - ativo
+
+### UserAccount
+
+- id
+- player_id
+- auth_provider
+- provider_subject
+- email_verificado
 - role
+- created_at
 
 ### Season
 
@@ -34,6 +43,10 @@
 - id
 - event_id
 - player_id
+- nome_contato
+- email_contato
+- claim_status
+- claimed_at
 - confirmou_presenca
 - pedido_vault
 - pagamento_confirmado
@@ -104,5 +117,8 @@ Calculado a partir de resultados validados em todos os eventos da season.
 - Rankings devem ser derivados de resultados validados, evitando dupla fonte de verdade.
 - `Deck` separado de `EventRegistration` permite reutilizar o mesmo deck em varios eventos.
 - `PodPlayer` precisa registrar qual deck foi usado naquela mesa para suportar futuras regras de troca de decks.
-- `Player.role` deve cobrir pelo menos jogador, admin_conselho e admin_geral no primeiro backend.
+- `EventRegistration.player_id` pode ficar vazio durante a inscrição pública, mas é obrigatório antes do check-in.
+- `UserAccount.provider_subject` é a identidade externa estável; e-mail serve para contato e auxílio no vínculo, não como chave primária.
+- `UserAccount.role` deve cobrir pelo menos jogador, admin_conselho e admin_geral no primeiro backend.
+- o vínculo de uma inscrição precisa ser auditável e corrigível pela equipe administrativa.
 - O codigo da Wizard pertence ao `Event` e deve ter uma janela de disponibilidade controlada pelo backend.
