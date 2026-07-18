@@ -1,46 +1,63 @@
 # Brainiac
 
-Brainiac e um app para organizar uma liguinha de Magic: The Gathering no formato Commander multiplayer, substituindo processos hoje manuais como inscricao em eventos, montagem de mesas, validacao de resultados e consolidacao de rankings.
+Brainiac é uma aplicação web para organizar uma liguinha de Magic: The Gathering no formato Commander multiplayer, substituindo processos hoje manuais como inscrição em eventos, montagem de mesas, validação de resultados e consolidação de rankings.
+
+## Direção atual
+
+O primeiro produto será uma aplicação web responsiva para jogadores, organização e conselho:
+
+- experiência do jogador mobile-first, acessível pelo navegador;
+- experiência administrativa otimizada para telas maiores, sem deixar de ser responsiva;
+- frontend React com TypeScript;
+- API TypeScript executada em Cloudflare Workers;
+- PostgreSQL no Supabase Free, acessado pelo Worker via Hyperdrive;
+- inscrição pública sem login, com autenticação obrigatória para confirmar a participação no dia do evento;
+- frontend e API publicados juntos na Cloudflare para manter um único domínio e um deploy simples;
+- Flutter, Android e iOS nativos ficam pausados até o produto web validar os fluxos do piloto.
+
+> A aplicação usa o ecossistema Node.js durante desenvolvimento, build e testes, mas a produção roda no runtime Cloudflare Workers, não em um processo Node.js tradicional.
 
 ## Objetivo do primeiro teste
 
-Validar se um app multiplataforma consegue substituir, com confianca, os fluxos mais trabalhosos do dia a dia da liguinha:
+Validar se a aplicação web consegue substituir, com confiança, os fluxos mais trabalhosos do dia a dia da liguinha:
 
-1. inscricao no evento;
-2. organizacao das mesas por rodada;
-3. registro e validacao de resultados;
+1. inscrição no evento;
+2. organização das mesas por rodada;
+3. registro e validação de resultados;
 4. ranking do dia;
 5. ranking geral da season.
 
 ## Escopo inicial
 
-- seasons com duracao aproximada de 6 meses;
-- calendario de eventos tematicos;
-- inscricao por evento com confirmacao de presenca, pedido da Vault, pagamento e deck submetido;
-- validacao manual dos decks pelo conselho;
+- seasons com duração aproximada de 6 meses;
+- calendário de eventos temáticos;
+- inscrição por evento com confirmação de presença, pedido da Vault, pagamento e deck submetido;
+- validação manual dos decks pelo conselho;
 - 4 rodadas por evento;
-- pods preferencialmente com 4 jogadores, aceitando mesas de 3 quando necessario;
-- geracao da rodada 1 a partir do ranking geral da season;
-- geracao das rodadas seguintes a partir do ranking parcial do dia;
-- validacao de resultados pelo conselho antes de a rodada seguinte ser montada;
-- leaderboard do dia e leaderboard geral da season.
-- app Flutter para web, Android e iOS;
-- codigo do evento da Wizard disponivel para copia perto do inicio do evento.
+- pods preferencialmente com 4 jogadores, aceitando mesas de 3 quando necessário;
+- geração da rodada 1 a partir do ranking geral da season;
+- geração das rodadas seguintes a partir do ranking parcial do dia;
+- validação de resultados pelo conselho antes de a rodada seguinte ser montada;
+- leaderboard do dia e leaderboard geral da season;
+- código do evento da Wizard disponível para cópia perto do início do evento.
+- login e vínculo da inscrição antes do check-in no dia do evento.
 
-## Documentacao inicial
+## Documentação
 
-- [Visao do produto](docs/product-brief.md)
-- [Regras de negocio](docs/rules.md)
-- [Modelo de dominio](docs/domain-model.md)
-- [Arquitetura inicial](docs/architecture.md)
-- [Backlog inicial](docs/backlog.md)
-- [Decisoes em aberto](docs/open-decisions.md)
-- [Decisoes arquiteturais](docs/decisions/)
+- [Visão do produto](docs/product-brief.md)
+- [Regras de negócio](docs/rules.md)
+- [Modelo de domínio](docs/domain-model.md)
+- [Arquitetura](docs/architecture.md)
+- [Estratégia de backlog](docs/backlog.md)
+- [Decisões em aberto](docs/open-decisions.md)
+- [Decisões arquiteturais](docs/decisions/)
+- [GitHub Project — Brainiac](https://github.com/users/daravahn/projects/1)
 
-## Principios do MVP
+## Princípios do MVP
 
-- resolver primeiro o trabalho do organizador e do conselho;
+- resolver primeiro os fluxos essenciais do jogador, do organizador e do conselho;
 - manter o ranking derivado de resultados validados;
-- preferir validacao manual onde a automacao ainda nao estiver provada;
-- tratar web e mobile como superficies de primeira classe;
+- preferir validação manual onde a automação ainda não estiver provada;
+- entregar primeiro uma experiência web responsiva bem resolvida;
+- manter as regras de negócio independentes do framework e do runtime;
 - deixar tracking detalhado de partida para fases posteriores.

@@ -2,7 +2,7 @@
 
 ## Status
 
-Proposta aceita para o primeiro corte
+Substituida pela [ADR 0005](0005-typescript-cloudflare-postgresql.md)
 
 ## Contexto
 
@@ -23,3 +23,7 @@ Usar ASP.NET Core com C# para o backend inicial.
 - o dominio pode ser organizado em camadas sem abandonar produtividade;
 - a API atende Flutter web e mobile pela mesma superficie;
 - a escolha do banco continua aberta entre motores relacionais compativeis com o deploy escolhido.
+
+## Revisao
+
+Em julho de 2026, a equipe alinhou o backend ao ecossistema TypeScript e a hospedagem Cloudflare. O registro acima permanece como contexto historico, mas nao orienta mais o MVP.

@@ -11,6 +11,8 @@
 
 ## Inscricao no evento
 
+A inscrição é pública e não exige login. Ela representa uma intenção de participar, não uma identidade autenticada nem um check-in válido.
+
 Cada jogador inscrito em um evento deve informar:
 
 - confirmacao de presenca;
@@ -20,6 +22,14 @@ Cada jogador inscrito em um evento deve informar:
 - deck submetido para conferencia de budget.
 
 O torneio e budget, com limite de R$ 100 incluindo o commander.
+
+Antes do check-in no dia do evento:
+
+- o jogador deve autenticar com uma conta válida;
+- a inscrição deve ser vinculada ao cadastro do jogador;
+- o vínculo pode ocorrer por e-mail verificado, token de reivindicação ou intervenção administrativa;
+- apenas organização ou conselho confirma pagamento e regularidade do deck;
+- somente inscrições autenticadas, vinculadas e regulares podem entrar na primeira rodada.
 
 ## Formacao das mesas
 

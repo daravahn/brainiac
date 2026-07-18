@@ -2,7 +2,7 @@
 
 ## Status
 
-Aceita
+Substituida pela [ADR 0004](0004-web-responsiva-primeiro.md)
 
 ## Contexto
 
@@ -21,3 +21,7 @@ Usar Flutter como frontend unico para web, Android e iOS desde o inicio.
 - a experiencia web precisara ser tratada com cuidado proprio, especialmente para telas administrativas;
 - a experiencia do jogador pode nascer mobile-first sem adiar a chegada em iOS e Android;
 - componentes e navegacao devem ser desenhados de forma adaptativa, nao apenas responsiva.
+
+## Revisao
+
+Em julho de 2026, Flutter foi pausado para reduzir o numero de superficies antes da validacao do produto. O registro acima permanece como contexto historico, mas nao orienta mais o MVP.
