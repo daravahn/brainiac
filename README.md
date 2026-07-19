@@ -53,6 +53,44 @@ Validar se a aplicação web consegue substituir, com confiança, os fluxos mais
 - [Decisões arquiteturais](docs/decisions/)
 - [GitHub Project — Brainiac](https://github.com/users/daravahn/projects/1)
 
+## Desenvolvimento local
+
+Pré-requisito: Node.js `^20.19.0` ou `>=22.12.0`.
+
+Instale todas as dependências a partir da raiz:
+
+```bash
+npm install
+```
+
+Inicie a aplicação web e a API juntas:
+
+```bash
+npm run dev
+```
+
+A aplicação web fica disponível em `http://localhost:5173` e encaminha chamadas de
+`/api` para o Worker local em `http://localhost:8787`. A tela inicial consulta
+`GET /api/v1/health` e exibe o estado da API.
+
+Para executar cada workspace separadamente, use dois terminais:
+
+```bash
+npm run dev --workspace @brainiac/api
+npm run dev --workspace @brainiac/web
+```
+
+## Build
+
+Gere os builds de todos os workspaces pela raiz:
+
+```bash
+npm run build
+```
+
+O workspace web executa a verificação de tipos e gera a SPA com Vite. O workspace
+da API valida e empacota o Worker com Wrangler em modo `dry-run`, sem publicar.
+
 ## Princípios do MVP
 
 - resolver primeiro os fluxos essenciais do jogador, do organizador e do conselho;
