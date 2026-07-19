@@ -108,7 +108,7 @@ Campos existentes que devem ser preservados:
 Ajustes recomendados:
 
 - adicionar somente o campo `Size`: XS, S, M, L;
-- acrescentar `Web`, `API`, `Data` e `Platform` as opcoes de `Area`;
+- manter o campo `Area` para a capacidade principal de negocio e usar labels `area:web`, `area:api`, `area:data` e `area:platform` para cortes tecnicos, que podem ser multiplos;
 - usar o campo nativo `Parent issue` e sub-issues para epics, sem criar um campo `Epic` paralelo;
 - nao criar um campo `Pilot`: `Fase` e `Prioridade` ja cobrem essa decisao.
 
